@@ -1,0 +1,172 @@
+{
+  "snippets": [
+    {
+      "name": "CPT Minimal",
+      "prefix": "cpt",
+      "file": "snippets/minimal_template.cpp",
+      "description": "Minimal CP template with fast I/O and utilities"
+    },
+    {
+      "name": "CPT Quick",
+      "prefix": "cpt-quick",
+      "file": "snippets/quick_template.cpp",
+      "description": "Ultra-minimal template for speed contests"
+    },
+    {
+      "name": "CPT DSU",
+      "prefix": "cpt-dsu",
+      "file": "snippets/dsu.cpp",
+      "description": "Disjoint Set Union with path compression"
+    },
+    {
+      "name": "CPT Segment Tree",
+      "prefix": "cpt-segtree",
+      "file": "snippets/segment_tree.cpp",
+      "description": "Generic segment tree with customizable merge"
+    },
+    {
+      "name": "CPT Segment Tree Lazy",
+      "prefix": "cpt-segtree-lazy",
+      "file": "snippets/segment_tree_lazy.cpp",
+      "description": "Segment tree with lazy propagation for range updates"
+    },
+    {
+      "name": "CPT Fenwick Tree",
+      "prefix": "cpt-fenwick",
+      "file": "snippets/fenwick_tree.cpp",
+      "description": "Fenwick tree (BIT) for prefix sums"
+    },
+    {
+      "name": "CPT Binary Search",
+      "prefix": "cpt-bs",
+      "file": "snippets/binary_search.cpp",
+      "description": "Binary search variants (first/last true, real numbers)"
+    },
+    {
+      "name": "CPT Modular Arithmetic",
+      "prefix": "cpt-mod",
+      "file": "snippets/modular_arithmetic.cpp",
+      "description": "Modular arithmetic with overflow protection"
+    },
+    {
+      "name": "CPT Dijkstra",
+      "prefix": "cpt-dijkstra",
+      "file": "snippets/graph_dijkstra.cpp",
+      "description": "Dijkstra's shortest path algorithm"
+    },
+    {
+      "name": "CPT BFS/DFS",
+      "prefix": "cpt-bfs",
+      "file": "snippets/graph_bfs_dfs.cpp",
+      "description": "BFS, DFS, and topological sort"
+    },
+    {
+      "name": "CPT LCA",
+      "prefix": "cpt-lca",
+      "file": "snippets/graph_lca.cpp",
+      "description": "LCA with binary lifting"
+    },
+    {
+      "name": "CPT KMP",
+      "prefix": "cpt-kmp",
+      "file": "snippets/string_kmp.cpp",
+      "description": "KMP pattern matching"
+    },
+    {
+      "name": "CPT Z-Algorithm",
+      "prefix": "cpt-z",
+      "file": "snippets/string_z_algorithm.cpp",
+      "description": "Z-algorithm for pattern matching"
+    },
+    {
+      "name": "CPT Rolling Hash",
+      "prefix": "cpt-hash",
+      "file": "snippets/string_rolling_hash.cpp",
+      "description": "Polynomial rolling hash"
+    },
+    {
+      "name": "CPT Number Theory",
+      "prefix": "cpt-nt",
+      "file": "snippets/number_theory.cpp",
+      "description": "Sieve, GCD, factorization, modular inverse"
+    },
+    {
+      "name": "CPT Sparse Table",
+      "prefix": "cpt-sparse",
+      "file": "snippets/sparse_table.cpp",
+      "description": "Sparse table for O(1) range min/max queries"
+    },
+    {
+      "name": "CPT Two Pointers",
+      "prefix": "cpt-2ptr",
+      "file": "snippets/two_pointers.cpp",
+      "description": "Two-pointer patterns for arrays"
+    },
+    {
+      "name": "CPT Sliding Window",
+      "prefix": "cpt-window",
+      "file": "snippets/sliding_window.cpp",
+      "description": "Sliding window patterns for subarrays"
+    },
+    {
+      "name": "CPT Trie",
+      "prefix": "cpt-trie",
+      "file": "snippets/trie.cpp",
+      "description": "Prefix tree for string operations"
+    },
+    {
+      "name": "CPT Monotonic Queue",
+      "prefix": "cpt-mono",
+      "file": "snippets/monotonic_queue.cpp",
+      "description": "Monotonic queue/stack for sliding window max/min"
+    },
+    {
+      "name": "CPT Intervals",
+      "prefix": "cpt-interval",
+      "file": "snippets/intervals.cpp",
+      "description": "Interval merge, insert, and overlap detection"
+    },
+    {
+      "name": "CPT Top-K",
+      "prefix": "cpt-topk",
+      "file": "snippets/topk_patterns.cpp",
+      "description": "Top-K patterns using quick select and heaps"
+    },
+    {
+      "name": "CPT Bit Manipulation",
+      "prefix": "cpt-bit",
+      "file": "snippets/bit_manipulation.cpp",
+      "description": "Bit manipulation tricks and patterns"
+    },
+    {
+      "name": "CPT PBDS",
+      "prefix": "cpt-pbds",
+      "file": "snippets/pbds.cpp",
+      "description": "Policy-based data structures (ordered_set, custom_hash)"
+    },
+    {
+      "name": "CPT Advanced Debug",
+      "prefix": "cpt-debug",
+      "file": "snippets/advanced_debug.cpp",
+      "description": "Advanced debug system with container printing"
+    },
+    {
+      "name": "CPT Grid Utils",
+      "prefix": "cpt-grid",
+      "file": "snippets/grid_utils.cpp",
+      "description": "Grid utilities and direction arrays"
+    },
+    {
+      "name": "CPT Random Utils",
+      "prefix": "cpt-random",
+      "file": "snippets/random_utils.cpp",
+      "description": "Random number generation for stress testing"
+    },
+    {
+      "name": "CPT Grandmaster",
+      "prefix": "cpt-gm",
+      "file": "snippets/grandmaster_template.cpp",
+      "description": "Complete grandmaster template with all utilities"
+    }
+  ]
+}

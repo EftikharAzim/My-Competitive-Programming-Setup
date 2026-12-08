@@ -1,0 +1,39 @@
+# Compiled binaries
+*.out
+*.exe
+*.o
+a.out
+a
+test_*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Test files
+*.test
+input.txt
+output.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VSCode (keep configuration)
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+# Temporary
+*.tmp
+*.swp
